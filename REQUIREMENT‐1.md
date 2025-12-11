@@ -45,5 +45,6 @@ https://github.com/user-attachments/assets/c543dd9e-e0e4-4ab9-944c-14bd8cccbeaf
 2. Invader Movement ✅
 3. Random firing ✅
 4. Speed increases as invaders die ✅
+5. Testing ✅
 
 Requirement-1 is successful!!
