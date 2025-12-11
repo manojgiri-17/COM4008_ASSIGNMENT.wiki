@@ -5,6 +5,7 @@
 2. Invader Movement
 3. Random firing
 4. Speed increases as invaders die
+5. Testing
 
 ### Three types of invaders: 
 * I created a list named rows_setup which defines the three types of invaders by assigning each alien sprite and score value. 
