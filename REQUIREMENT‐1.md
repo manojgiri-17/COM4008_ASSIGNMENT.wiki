@@ -21,3 +21,11 @@
 
 https://github.com/user-attachments/assets/0b1e466d-568a-4e7e-a162-399b219797f5
 
+### Random firing
+* A timer is implemented using pygame.time.get_ticks(). 
+* When enough time has passed, one invader is randomly chosen using random.choice(invaders). 
+* A bullet is then created beneath that invader and added to the invader bullet list. 
+* This achieves the required random enemy firing mechanic.
+
+https://github.com/user-attachments/assets/02c678b6-9c45-40d2-8bcb-4b1d59466694
+
