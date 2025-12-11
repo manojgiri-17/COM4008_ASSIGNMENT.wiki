@@ -8,3 +8,7 @@
 https://github.com/user-attachments/assets/2fc18f3d-fba4-4d06-9db7-f5afeacddecb
 
 ### Conclusion
+Three types of invaders ✅
+Invader Movement ✅
+Random firing ✅
+Speed increases as invaders die ✅
