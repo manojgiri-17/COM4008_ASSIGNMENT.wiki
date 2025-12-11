@@ -38,3 +38,8 @@ https://github.com/user-attachments/assets/6f9696d0-f3ef-4fac-8d12-93accda0df4f
 <img width="751" height="916" alt="Screenshot 2025-12-11 023805" src="https://github.com/user-attachments/assets/f9541d12-4d93-4534-b4b4-529ac6f5005c" />
 
 ### Testing:
+For testing purposes, an Invader class was temporarily added so that invaders could shoot randomly. This allowed me to test player collision, life loss, and respawn behavior.
+
+https://github.com/user-attachments/assets/fcaf3435-f99a-49a0-ba61-74bfdbb8aa9a
+
+### Conclusion:
