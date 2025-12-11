@@ -43,3 +43,8 @@ For testing purposes, an Invader class was temporarily added so that invaders co
 https://github.com/user-attachments/assets/fcaf3435-f99a-49a0-ba61-74bfdbb8aa9a
 
 ### Conclusion:
+1. Defender (Player)
+2. Defender Movement
+3. Defender Bullet and Collision
+4. Life Bars
+5. Testing
