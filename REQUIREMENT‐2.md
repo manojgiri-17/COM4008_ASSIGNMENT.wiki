@@ -4,7 +4,8 @@
 1. Defender (Player)
 2. Defender Movement
 3. Defender Bullet and Collision
-3. Life Bars
+4. Life Bars
+5. Testing
 
 ### Defender (Player):
 * The defender is created using a Defender class. 
@@ -21,7 +22,7 @@
 
 https://github.com/user-attachments/assets/be06851e-b017-46ea-b14d-0ded227fe348
 
-### Defender Bullet and Collision
+### Defender Bullet and Collision:
 * The player can shoot multiple bullets continuously by pressing the space bar. 
 * Each bullet is added to a list and moves upward. 
 * Collision detection uses pygame.Rect.colliderect() to check if a bullet hits an invader. 
@@ -29,3 +30,11 @@ https://github.com/user-attachments/assets/be06851e-b017-46ea-b14d-0ded227fe348
 
 https://github.com/user-attachments/assets/6f9696d0-f3ef-4fac-8d12-93accda0df4f
 
+### Life Bars:
+* The defender starts with three lives. 
+* When hit by an enemy bullet, one life is lost and the player respawns. 
+* The remaining lives are displayed on the screen using small life icons, giving clear visual feedback to the player.
+
+<img width="751" height="916" alt="Screenshot 2025-12-11 023805" src="https://github.com/user-attachments/assets/f9541d12-4d93-4534-b4b4-529ac6f5005c" />
+
+### Testing:
