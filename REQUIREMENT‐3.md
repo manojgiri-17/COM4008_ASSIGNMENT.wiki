@@ -12,7 +12,7 @@
 
 <img width="749" height="917" alt="image" src="https://github.com/user-attachments/assets/a77355e3-44c1-4cf0-a9fb-dd3d09ad103f" />
 
-### ## Collision With Barriers:
+### Collision With Barriers:
 * I added collision detection so that every bullet, whether fired by the player or an invader, interacts with the barrier blocks.
 * When a bullet hits a barrier block, that block is removed, making the shield gradually disappear.
 * Player bullets and invader bullets both damage the barrier.
