@@ -1,0 +1,1 @@
+Every three requirements is combined.
