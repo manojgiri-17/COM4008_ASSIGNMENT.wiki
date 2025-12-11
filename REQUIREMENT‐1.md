@@ -21,11 +21,22 @@
 
 https://github.com/user-attachments/assets/0b1e466d-568a-4e7e-a162-399b219797f5
 
-### Random firing
+### Random firing:
 * A timer is implemented using pygame.time.get_ticks(). 
 * When enough time has passed, one invader is randomly chosen using random.choice(invaders). 
 * A bullet is then created beneath that invader and added to the invader bullet list. 
 * This achieves the required random enemy firing mechanic.
 
 https://github.com/user-attachments/assets/02c678b6-9c45-40d2-8bcb-4b1d59466694
+
+### Speed increases as invaders die:
+* The speed increases automatically as invaders are destroyed. 
+* This is achieved by keeping track of the total invaders at the start and calculating how many have been removed. 
+* The speed formula: ( enemy_speed = 0.3 + dead * 0.07 )
+
+### Testing:
+To test Requirement 1, a Defender class was implemented with the ability to shoot bullets. Bullet collision detection was added between the player’s bullets and the invaders to verify correct interaction. When a bullet collides with an invader, the invader is removed from the invaders array, which confirms that the movement system, collision logic, and invader reduction behavior function as expected.
+
+
+https://github.com/user-attachments/assets/c543dd9e-e0e4-4ab9-944c-14bd8cccbeaf
 
