@@ -19,3 +19,8 @@
 * This creates a realistic system where the shield slowly breaks down depending on the direction of attacks.
 
 ### Testing:
+* For testing, I temporarily added an invader, a defender, and both invader bullets and defender bullets.
+* This allowed me to verify that the barriers correctly detect collisions from both sides and that the barrier blocks disappear when hit.
+
+https://github.com/user-attachments/assets/7b2596f0-8559-4e25-9042-bd752810b921
+
