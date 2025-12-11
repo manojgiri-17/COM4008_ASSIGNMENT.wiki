@@ -22,7 +22,7 @@
 
 https://github.com/user-attachments/assets/be06851e-b017-46ea-b14d-0ded227fe348
 
-### Defender Bullet and Collision
+### Defender Bullet and Collision:
 * The player can shoot multiple bullets continuously by pressing the space bar. 
 * Each bullet is added to a list and moves upward. 
 * Collision detection uses pygame.Rect.colliderect() to check if a bullet hits an invader. 
