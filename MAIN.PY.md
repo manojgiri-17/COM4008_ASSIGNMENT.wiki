@@ -12,3 +12,7 @@ Three types of invaders ✅
 Invader Movement ✅
 Random firing ✅
 Speed increases as invaders die ✅
+Defender (Player) ✅
+Defender Movement ✅
+Defender Bullet and Collision ✅
+Life Bars ✅
